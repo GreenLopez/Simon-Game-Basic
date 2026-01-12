@@ -1,0 +1,63 @@
+body{
+    display: flex;
+
+    z-index: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+#login{
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    margin-top: 10%;
+
+    background-color: rgb(6, 202, 104);
+    
+    border-color: rgb(0, 38, 252);
+    border-width: 15px;
+    border-style: ridge;
+    border-radius: 15%;
+
+    height: 400px;
+    width: 400px;
+}
+
+label{
+    padding: 10px;
+
+    font-size: larger;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+p{
+    font-size: large;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+    padding-top: 45px;
+    padding-right: 30px;
+    padding-left: 45px;
+}
+
+#goToGame{
+    top: 50%;
+    margin-top: 40px;
+    width: 115px;
+    border-width: 2px;
+
+    border-radius: 20%;
+}
+
+#textField{
+    z-index: 2;
+    padding: 5px;
+
+    border-width: 4px;
+    border-color: rgb(42, 7, 240);
+    border-radius: 5%;
+    background-color: yellow;
+}
